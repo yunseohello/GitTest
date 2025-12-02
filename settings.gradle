@@ -1,0 +1,2 @@
+rootProject.name = "translate_play"
+include ':app'
